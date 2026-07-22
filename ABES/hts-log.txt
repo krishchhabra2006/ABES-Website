@@ -1,0 +1,68 @@
+HTTrack3.49-2+htsswf+htsjava launched on Wed, 22 Jul 2026 09:09:53 at https://www.abes.ac.in/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://www.abes.ac.in/ -O1 "C:\My Web Sites\ABES" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+09:10:53	Error: 	Unable to save file C:/My Web Sites/ABES/www.abes.ac.in/life-at-abes.html: Permission denied
+09:11:43	Error: 	Unable to save file C:/My Web Sites/ABES/www.abes.ac.in/orbits.html: Permission denied
+09:11:43	Error: 	"Not Found" (404) at link https://www.abes.ac.in/signals/config/ (from https://connect.facebook.net/en_US/fbevents.js)
+09:11:43	Error: 	"Not Found" (404) at link https://www.abes.ac.in/t (from https://connect.facebook.net/en_US/fbevents.js)
+09:11:43	Error: 	"Not Found" (404) at link https://www.abes.ac.in/e (from https://connect.facebook.net/en_US/fbevents.js)
+09:11:43	Error: 	"Not Found" (404) at link https://www.abes.ac.in/signals/plugins/ (from https://connect.facebook.net/en_US/fbevents.js)
+09:11:43	Error: 	"Not Found" (404) at link https://www.abes.ac.in/schema.org/ (from https://connect.facebook.net/en_US/fbevents.js)
+09:11:43	Error: 	"Not Found" (404) at link https://www.abes.ac.in/t.resolvedLink (from https://connect.facebook.net/en_US/fbevents.js)
+09:11:43	Error: 	"Not Found" (404) at link https://www.abes.ac.in/o (from https://connect.facebook.net/en_US/fbevents.js)
+09:11:43	Error: 	"Not Found" (404) at link https://www.abes.ac.in/signals/iwl.js (from https://connect.facebook.net/en_US/fbevents.js)
+09:11:43	Error: 	"Not Found" (404) at link https://www.abes.ac.in/signals/iwl.js?pixel_id= (from https://connect.facebook.net/en_US/fbevents.js)
+09:11:43	Error: 	"Not Found" (404) at link https://www.abes.ac.in/n.dl (from https://connect.facebook.net/en_US/fbevents.js)
+09:11:43	Error: 	"Not Found" (404) at link https://www.abes.ac.in/n.rl (from https://connect.facebook.net/en_US/fbevents.js)
+09:11:48	Error: 	"Not Found" (404) at link https://www.abes.ac.in/cdn-cgi/l/email-protection (from https://www.abes.ac.in/placement.html)
+09:11:48	Warning: 	Moved Permanently for https://www.abes.ac.in/life-at-abes.html/
+09:11:48	Warning: 	File has moved from https://www.abes.ac.in/life-at-abes.html/ to https://www.abes.ac.in/life-at-abes.html
+09:11:58	Error: 	Unable to save file C:/My Web Sites/ABES/www.abes.ac.in/ncc.html: Permission denied
+09:11:58	Warning: 	Moved Permanently for https://www.abes.ac.in/orbits.html/
+09:11:58	Warning: 	File has moved from https://www.abes.ac.in/orbits.html/ to https://www.abes.ac.in/orbits.html
+09:11:59	Warning: 	Retry after error -5 (Unable to get server's address: No such host is known. ) at link https://data.coderzalgo.tech/dyi2eiqum/image/upload/q_auto%2Ch_50/v1720203986/12 Orbits/icons/reverse_engg_zdecji.png (from https://www.abes.ac.in/orbits.html)
+09:11:59	Warning: 	Retry after error -5 (Unable to get server's address: unknown error) at link https://data.coderzalgo.tech/dyi2eiqum/image/upload/q_auto%2Ch_50/v1720203986/12 Orbits/icons/spm_dev_qzirmi.png (from https://www.abes.ac.in/orbits.html)
+09:11:59	Warning: 	Retry after error -5 (Unable to get server's address: unknown error) at link https://data.coderzalgo.tech/dyi2eiqum/image/upload/q_auto%2Ch_50/v1720203986/12 Orbits/icons/iot_lv0zek.png (from https://www.abes.ac.in/orbits.html)
+09:11:59	Warning: 	Retry after error -5 (Unable to get server's address: unknown error) at link https://data.coderzalgo.tech/dyi2eiqum/image/upload/q_auto%2Ch_55/v1720203987/12 Orbits/icons/Firmware_design_wldbla.png (from https://www.abes.ac.in/orbits.html)
+09:11:59	Error: 	"Not Found" (404) at link https://www.abes.ac.in/www.linkedin.com/in/rakesh-gupta-b29709289 (from https://www.abes.ac.in/orbits.html)
+09:11:59	Error: 	"Unauthorized" (401) at link https://res.cloudinary.com/dyi2eiqum/image/upload/q_auto,w_1080/v1718831964/6 LifeatABESEC/Banner-3_cgmkf8.jpg (from https://www.abes.ac.in/styles/life@abes.css)
+09:11:59	Error: 	"Unauthorized" (401) at link https://res.cloudinary.com/dyi2eiqum/image/upload/f_auto,q_auto,w_1080/v1717835380/6 LifeatABESEC/Fests/Banner1_ju6t9c.jpg (from https://www.abes.ac.in/styles/life@abes.css)
+09:11:59	Error: 	"Unauthorized" (401) at link https://res.cloudinary.com/dyi2eiqum/image/upload/f_auto,q_auto,w_1080/v1717835399/6 LifeatABESEC/SportsRecreation/DSC_5838_pm45yx.jpg (from https://www.abes.ac.in/styles/life@abes.css)
+09:11:59	Error: 	"Unauthorized" (401) at link https://res.cloudinary.com/dyi2eiqum/image/upload/f_auto,q_auto,h_600/v1717835312/6 LifeatABESEC/Our Facilities/Hostels_zvyzro.jpg (from https://www.abes.ac.in/styles/life@abes.css)
+09:11:59	Error: 	"Unauthorized" (401) at link https://res.cloudinary.com/dyi2eiqum/image/upload/f_auto,q_auto,h_600/v1717835389/6 LifeatABESEC/Our Facilities/Clubs_dvwed9.jpg (from https://www.abes.ac.in/styles/life@abes.css)
+09:11:59	Error: 	"Unauthorized" (401) at link https://res.cloudinary.com/dyi2eiqum/image/upload/f_auto,q_auto,h_600/v1717835389/6 LifeatABESEC/Our Facilities/Basic_amenities_b6sxzo.jpg (from https://www.abes.ac.in/styles/life@abes.css)
+09:11:59	Error: 	"Unauthorized" (401) at link https://res.cloudinary.com/dyi2eiqum/image/upload/f_auto,q_auto,h_600/v1717835330/6 LifeatABESEC/Our Facilities/Library_njwjrk.jpg (from https://www.abes.ac.in/styles/life@abes.css)
+09:11:59	Error: 	"Unauthorized" (401) at link https://res.cloudinary.com/dyi2eiqum/image/upload/f_auto,q_auto,h_400/v1717834069/6 LifeatABESEC/Our Facilities/Dining_Services_g7k150.jpg (from https://www.abes.ac.in/styles/life@abes.css)
+09:11:59	Error: 	"Unauthorized" (401) at link https://res.cloudinary.com/dyi2eiqum/image/upload/f_auto,q_auto,h_600/v1717835321/6 LifeatABESEC/Our Facilities/Classroom_jhqb7z.jpg (from https://www.abes.ac.in/styles/life@abes.css)
+09:11:59	Error: 	"Unauthorized" (401) at link https://res.cloudinary.com/dyi2eiqum/image/upload/f_auto,q_auto,h_600/v1718832235/6 LifeatABESEC/Screenshot_2024-06-20_at_2.53.43_AM_y2dpfi.png (from https://www.abes.ac.in/styles/life@abes.css)
+09:11:59	Error: 	"Unauthorized" (401) at link https://res.cloudinary.com/dyi2eiqum/image/upload/f_auto,q_auto,h_500/v1717835322/6 LifeatABESEC/HealthNWellness/Medical_Services_djtkgw.jpg (from https://www.abes.ac.in/styles/life@abes.css)
+09:11:59	Error: 	"Unauthorized" (401) at link https://res.cloudinary.com/dyi2eiqum/image/upload/f_auto,q_auto,h_500/v1717835240/6 LifeatABESEC/HealthNWellness/Counselling_pk6hvh.png (from https://www.abes.ac.in/styles/life@abes.css)
+09:11:59	Error: 	"Unauthorized" (401) at link https://res.cloudinary.com/dyi2eiqum/image/upload/f_auto,q_auto,h_500/v1717835247/6 LifeatABESEC/Community Engagements/HUHC_1_v6maze.jpg (from https://www.abes.ac.in/styles/life@abes.css)
+09:11:59	Error: 	"Unauthorized" (401) at link https://res.cloudinary.com/dyi2eiqum/image/upload/f_auto,q_auto,h_500/v1717835257/6 LifeatABESEC/Community Engagements/LDL_ehv2nk.jpg (from https://www.abes.ac.in/styles/life@abes.css)
+09:11:59	Error: 	"Unauthorized" (401) at link https://res.cloudinary.com/dyi2eiqum/image/upload/f_auto,q_auto,h_400/v1717835335/6 LifeatABESEC/ArtnCulture/Genero_Cover_2_fop49k.jpg (from https://www.abes.ac.in/styles/life@abes.css)
+09:11:59	Error: 	"Unauthorized" (401) at link https://res.cloudinary.com/dyi2eiqum/image/upload/f_auto,q_auto,h_400/v1717835381/6 LifeatABESEC/ArtnCulture/Tech_Fest_t0r4ra.jpg (from https://www.abes.ac.in/styles/life@abes.css)
+09:11:59	Error: 	"Unauthorized" (401) at link https://res.cloudinary.com/dyi2eiqum/image/upload/f_auto,q_auto,h_400/v1717835397/6 LifeatABESEC/ArtnCulture/Utsaaha_Cover_fa4cyt.jpg (from https://www.abes.ac.in/styles/life@abes.css)
+09:11:59	Error: 	"Unauthorized" (401) at link https://res.cloudinary.com/dyi2eiqum/image/upload/f_auto,q_auto,h_400/v1717835385/6 LifeatABESEC/ArtnCulture/TEDx_Cover_strjyh.jpg (from https://www.abes.ac.in/styles/life@abes.css)
+09:11:59	Error: 	"Unauthorized" (401) at link https://res.cloudinary.com/dyi2eiqum/image/upload/f_auto,q_auto,h_400/v1717835318/6 LifeatABESEC/ArtnCulture/Student_s_Participation_outside_college_2_ll5vmr.jpg (from https://www.abes.ac.in/styles/life@abes.css)
+09:11:59	Error: 	"Unauthorized" (401) at link https://res.cloudinary.com/dyi2eiqum/image/upload/f_auto,q_auto,h_400/v1717835339/6 LifeatABESEC/Admission_Open_kpafnt.jpg (from https://www.abes.ac.in/styles/life@abes.css)
+09:11:59	Warning: 	Moved Permanently for https://www.abes.ac.in/ncc.html/
+09:11:59	Warning: 	File has moved from https://www.abes.ac.in/ncc.html/ to https://www.abes.ac.in/ncc.html
+09:12:03	Error: 	"Not Found" (404) at link https://www.abes.ac.in/assets/inurture/image (from https://www.abes.ac.in/styles/orbits.css)
+09:12:03	Warning: 	Retry after error -5 (Unable to get server's address: unknown error) at link https://data.coderzalgo.tech/dyi2eiqum/image/upload/q_auto%2Ch_50/v1720203986/12 Orbits/icons/reverse_engg_zdecji.png (from https://www.abes.ac.in/orbits.html)
+09:12:03	Warning: 	Retry after error -5 (Unable to get server's address: unknown error) at link https://data.coderzalgo.tech/dyi2eiqum/image/upload/q_auto%2Ch_50/v1720203986/12 Orbits/icons/spm_dev_qzirmi.png (from https://www.abes.ac.in/orbits.html)
+09:12:03	Warning: 	Retry after error -5 (Unable to get server's address: unknown error) at link https://data.coderzalgo.tech/dyi2eiqum/image/upload/q_auto%2Ch_50/v1720203986/12 Orbits/icons/iot_lv0zek.png (from https://www.abes.ac.in/orbits.html)
+09:12:03	Warning: 	Retry after error -5 (Unable to get server's address: unknown error) at link https://data.coderzalgo.tech/dyi2eiqum/image/upload/q_auto%2Ch_55/v1720203987/12 Orbits/icons/Firmware_design_wldbla.png (from https://www.abes.ac.in/orbits.html)
+09:12:03	Error: 	"Unauthorized" (401) at link https://res.cloudinary.com/dyi2eiqum/image/upload/h_400,w_500,f_auto,q_auto/v1699547688/abes/life_abes-medical_rov9oq.png (from https://www.abes.ac.in/styles/clubs.css)
+09:12:03	Error: 	"Unauthorized" (401) at link https://res.cloudinary.com/dyi2eiqum/image/upload/h_400,w_500,f_auto,q_auto/v1699547685/abes/life_abes-yourdost_jnxo3d.png (from https://www.abes.ac.in/styles/clubs.css)
+09:12:06	Error: 	"Unable to get server's address: unknown error" (-5) after 2 retries at link https://data.coderzalgo.tech/dyi2eiqum/image/upload/q_auto%2Ch_50/v1720203986/12 Orbits/icons/reverse_engg_zdecji.png (from https://www.abes.ac.in/orbits.html)
+09:12:06	Error: 	"Unable to get server's address: unknown error" (-5) after 2 retries at link https://data.coderzalgo.tech/dyi2eiqum/image/upload/q_auto%2Ch_50/v1720203986/12 Orbits/icons/spm_dev_qzirmi.png (from https://www.abes.ac.in/orbits.html)
+09:12:06	Error: 	"Unable to get server's address: unknown error" (-5) after 2 retries at link https://data.coderzalgo.tech/dyi2eiqum/image/upload/q_auto%2Ch_50/v1720203986/12 Orbits/icons/iot_lv0zek.png (from https://www.abes.ac.in/orbits.html)
+09:12:06	Error: 	"Unable to get server's address: unknown error" (-5) after 2 retries at link https://data.coderzalgo.tech/dyi2eiqum/image/upload/q_auto%2Ch_55/v1720203987/12 Orbits/icons/Firmware_design_wldbla.png (from https://www.abes.ac.in/orbits.html)
+
+HTTrack Website Copier/3.49-2 mirror complete in 2 minutes 13 seconds : 331 links scanned, 279 files written (123947829 bytes overall) [122738723 bytes received at 922847 bytes/sec], 2097424 bytes transferred using HTTP compression in 53 files, ratio 27%, 18.8 requests per connection
+(43 errors, 14 warnings, 0 messages)
